@@ -1,6 +1,8 @@
 # Hey, I'm David
 
-I build things that help people discover what matters.
+I build things that help people discover what matters. Below are some of my passionprojects. I'm based in Málaga, Spain, helping expats across Europe with English-speaking AI development and services that fit naturally into their existing distribution. I also help identify where your customers already are.
+
+[ac0.ai](https://ac0.ai)
 
 ## What I'm working on
 
