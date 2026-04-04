@@ -1,20 +1,27 @@
 # Hey, I'm David
 
-I build tools that help people discover worship music and find their way to church.
+I build things that help people discover what matters.
 
 ## What I'm working on
 
 ### [GospelChannel.com](https://gospelchannel.com)
 
-A curated worship and gospel discovery platform - helping people find their way to the Lord, or just explore worship all over the world.
+Helping people find their way to the Lord - or just explore worship all over the world.
 
-Browse churches, listen to playlists, watch worship videos, and discover communities across 50+ countries.
+Browse churches, listen to playlists, watch worship videos, and discover communities across 50+ countries. [Open source](https://github.com/Ac0AI/gospelcloud).
 
-Built with Next.js, Cloudflare Workers, Neon, Spotify, and YouTube.
+### [sauna.guide](https://sauna.guide)
 
-The project is [open source](https://github.com/Ac0AI/gospelcloud).
+Every Thursday: why heat heals, where to find it, and five minutes of stillness.
+
+A sauna directory, destination guides, and a weekly newsletter about the science and soul of sauna.
+
+### [euinc.me](https://euinc.me)
+
+Independent guide tracking the EU Inc regulation - the proposed 28th regime that would let you incorporate across Europe with one entity.
 
 ## Links
 
 - [GospelChannel.com](https://gospelchannel.com) - worship discovery platform
-- [GitHub](https://github.com/Ac0AI) - open source projects
+- [sauna.guide](https://sauna.guide) - sauna directory and newsletter
+- [euinc.me](https://euinc.me) - EU Inc regulation tracker
