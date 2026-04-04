@@ -10,7 +10,7 @@ I build things that help people discover what matters. Below are some of my pass
 
 Helping people find their way to the Lord - or just explore worship all over the world.
 
-Browse churches, listen to playlists, watch worship videos, and discover communities across 70+ countries. [Open source](https://github.com/Ac0AI/gospelcloud).
+Browse churches, listen to playlists, watch worship videos, and discover communities across 70+ countries. [Open source](https://github.com/Ac0AI/gospelchannel).
 
 ### [sauna.guide](https://sauna.guide)
 
